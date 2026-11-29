@@ -1,0 +1,6 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+.streamlit/secrets.toml
+streamlit/credentials.toml
