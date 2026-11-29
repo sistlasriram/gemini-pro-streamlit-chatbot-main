@@ -3,8 +3,9 @@ services:
     name: gemini-streamlit-chatbot
     runtime: python
     plan: free
-    buildCommand: pip install -r requirements.txt
-    startCommand: streamlit run main.py --server.address 0.0.0.0 --server.port $PORT --server.headless true
+    rootDir: .
+    buildCommand: cd gemini-pro-streamlit-chatbot-main && pip install -r requirements.txt
+    startCommand: cd gemini-pro-streamlit-chatbot-main && streamlit run main.py --server.address 0.0.0.0 --server.port $PORT --server.headless true
     healthCheckPath: /_stcore/health
     envVars:
       - key: PYTHON_VERSION
