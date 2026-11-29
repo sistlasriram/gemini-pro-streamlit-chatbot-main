@@ -32,4 +32,4 @@ Use Python 3.12 with the pinned dependencies.
 2. In Render, choose **New → Blueprint**, connect the repository, and deploy using `render.yaml`.
 3. Enter a newly generated Google AI API key for the `GOOGLE_API_KEY` environment variable when Render prompts for it. Do not commit the key or put it in `render.yaml`.
 
-The Blueprint uses Python 3.12.10, installs `requirements.txt`, and starts Streamlit on Render's assigned port. The free instance may sleep when idle.
+The Blueprint sets the service root to this app folder, uses Python 3.12.10, installs `requirements.txt`, and starts Streamlit on Render's assigned port. The free instance may sleep when idle.
