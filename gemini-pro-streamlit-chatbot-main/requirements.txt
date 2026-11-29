@@ -1,3 +1,4 @@
 python-dotenv==1.0.1
 google-genai==3.6.1
 streamlit==1.30.0
+pyarrow==17.0.0
